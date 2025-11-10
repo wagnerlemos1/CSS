@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+}
+
+
+.text {
+    display: inline-block;
+    width: 60%;
+    margin-top: 10%;
+    padding-left: 132px;
+}
+
+
+.head {
+    display: inline-block;
+    background: rgba(93, 93, 125, .16);
+    height: 100vh;
+    width: 40%;
+    position: absolute;
+
+}
+
+img {
+    position: relative;
+    top: 18%;
+    right: 130px;
+
+}
+
+h1 {
+    font-weight: 400;
+    font-size: 70px;
+    line-height: 80px;
+    letter-spacing: 0px;
+    color: #5D5D7D;
+    width: 368px;
+    height: 160px;
+
+}
+
+p {
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    color: #5D5D7D;
+    width: 540px;
+    margin: 15px 0px;
+
+}
+
+button {
+    background: rgb(233, 82, 233);
+    border: none;
+    border-radius: 30px;
+    width: 269px;
+    height: 62px;
+    color: white;
+    outline: none;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    cursor: pointer;
+
+}
+
+button:hover {
+    opacity: .4;
+}
+
+button:active {
+    opacity: .8;
+}
+
+
+header {
+    margin: 24px 57px 0px 57px;
+}
+
+.link {
+    margin-right: 32px;
+    width: 376px;
+    height: 41px;
+    color: #5D5D7D;
+    font-size: 28px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    cursor: pointer;
+}
+
+.link:nth-child(2) {
+    opacity: .4;
+
+}
+
+.link:hover {
+    opacity: .4;
+}
+
+.link:active {
+    opacity: .8;
+}
